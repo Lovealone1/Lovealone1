@@ -24,8 +24,9 @@ My development workflow increasingly revolves around autonomous and collaborativ
 
 My goal is to evolve beyond AI-assisted coding into fully agentic development workflows, where specialized agents collaborate throughout the software development lifecycle while maintaining engineering standards, architectural consistency, and human oversight where necessary.
 
-My background in software engineering provides the foundation for building these intelligent systems.
-I have experience developing scalable SaaS platforms, ERP systems, financial applications, automation tools, and data-driven solutions.
+My background in software engineering provides the foundation for building these intelligent systems. Over the past **4 years, I have been designing and building software solutions end-to-end**, covering the entire development lifecycle — from database modeling, system architecture, and backend engineering to frontend development, infrastructure configuration, and production deployments.
+
+Throughout this journey, I have worked on scalable SaaS platforms, ERP systems, financial applications, automation tools, and data-driven solutions, taking ideas from initial requirements and architectural decisions to fully functional, production-ready applications. This hands-on experience has given me a comprehensive understanding of how software systems are designed, built, integrated, deployed, and maintained in real-world environments.
 
 ---
 
