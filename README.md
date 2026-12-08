@@ -5,18 +5,27 @@
 
 *Systems Engineer | Full-Stack Developer | Python, NestJS & NodeJS | React, Next.js & VueJS | AI Integration |*
 
-I'm a Systems Engineer and Full-Stack Developer passionate about building software that solves real business problems. Over the past few years, I've worked on scalable SaaS platforms, ERP systems, automation tools, and AI-powered applications designed to improve operational efficiency, streamline workflows, and support business growth.
+I'm a Systems Engineer and Software Developer focused on building intelligent software systems through advanced AI integration, agentic architectures, and modern software engineering practices.
 
-My primary expertise lies in backend development, where I enjoy designing robust architectures, scalable APIs, distributed systems, and data-driven solutions capable of supporting demanding business environments. I complement this with modern frontend development to deliver complete end-to-end products that prioritize maintainability, performance, and user experience.
+My work revolves around designing and developing AI-powered applications, autonomous agents, multi-agent systems, and intelligent automation solutions that solve real-world business problems.
 
-Artificial Intelligence has become one of my strongest areas of interest, and I enjoy integrating AI capabilities into software products through intelligent automation, recommendation systems, embeddings, analytics, and LLM-powered workflows that create measurable business value.
+I believe the next generation of software will be built around intelligent systems capable of reasoning, interacting with tools, orchestrating workflows, and executing complex tasks with increasing autonomy. My focus is on engineering these systems to be reliable, scalable, observable, and production-ready.
 
-Beyond software development, I have experience in DevOps and cloud-native practices, including containerization with Docker, orchestration with Kubernetes, CI/CD pipeline design, infrastructure automation, observability, and cloud deployments across AWS and Google Cloud Platform. I enjoy bridging the gap between development and operations to build reliable, scalable, and production-ready systems.
+I'm actively embracing an agent-first approach to software development, where AI agents are integrated throughout the engineering lifecycle.
 
-I am passionate about software architecture, system design, scalability, and continuous improvement. I enjoy learning new technologies, exploring emerging trends in AI and cloud computing, and taking on challenges that push me to grow both technically and professionally.
+My development workflow increasingly revolves around autonomous and collaborative coding agents, using them for:
 
-Outside of work, I enjoy building personal projects, experimenting with new ideas, and transforming concepts into products that deliver real-world impact.
+- Requirements analysis and technical planning.
+- Architecture design and implementation.
+- Code generation, refactoring, and optimization.
+- Automated testing, debugging, and code reviews.
+- Documentation and continuous development.
+- Coordinating multiple agents across parallel engineering tasks.
 
+My goal is to evolve beyond AI-assisted coding into fully agentic development workflows, where specialized agents collaborate throughout the software development lifecycle while maintaining engineering standards, architectural consistency, and human oversight where necessary.
+
+My background in software engineering provides the foundation for building these intelligent systems.
+I have experience developing scalable SaaS platforms, ERP systems, financial applications, automation tools, and data-driven solutions.
 ---
 
 ## Technologies & Tools
