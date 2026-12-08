@@ -26,6 +26,7 @@ My goal is to evolve beyond AI-assisted coding into fully agentic development wo
 
 My background in software engineering provides the foundation for building these intelligent systems.
 I have experience developing scalable SaaS platforms, ERP systems, financial applications, automation tools, and data-driven solutions.
+
 ---
 
 ## Technologies & Tools
